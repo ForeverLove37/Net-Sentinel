@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(go mod tidy:*)",
+      "Bash(npm install)",
+      "Bash(docker compose up:*)",
+      "Bash(docker compose build:*)",
+      "Bash(curl:*)",
+      "Bash(docker compose down:*)",
+      "Bash(docker compose exec:*)"
+    ]
+  }
+}

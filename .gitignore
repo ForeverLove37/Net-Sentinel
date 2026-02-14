@@ -1,0 +1,38 @@
+.git
+.DS_Store
+node_modules
+dist
+*.log
+.env
+data/
+*.db
+*.db-shm
+*.db-wal
+
+# IDE & System
+.DS_Store
+.vscode/
+.idea/
+
+# Backend (Go)
+server/server
+server/main
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Frontend (Node/Vue)
+web/node_modules/
+web/dist/
+web/npm-debug.log*
+web/yarn-error.log*
+
+data/*.db
+data/*.db-shm
+data/*.db-wal
+
+*.pem
+*.key
+*.crt
+nginx/ssl/
