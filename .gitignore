@@ -13,6 +13,8 @@ data/
 .DS_Store
 .vscode/
 .idea/
+.claude/
+.claude
 
 # Backend (Go)
 server/server
@@ -31,6 +33,7 @@ web/yarn-error.log*
 data/*.db
 data/*.db-shm
 data/*.db-wal
+*.log
 
 *.pem
 *.key
